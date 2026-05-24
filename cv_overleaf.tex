@@ -1,0 +1,256 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[scaled]{helvet}
+\renewcommand\familydefault{\sfdefault}
+\usepackage[left=1.2cm,right=1.2cm,top=1.2cm,bottom=1.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\usepackage{tikz}
+\usepackage[many]{tcolorbox}
+\usepackage{needspace}
+
+% Colors
+\definecolor{darkblue}{HTML}{2c3e50}
+\definecolor{teal}{HTML}{45a29e}
+\definecolor{lightgray}{HTML}{f5f6fa}
+\definecolor{textdark}{HTML}{333333}
+\definecolor{textlight}{HTML}{777777}
+
+% Formatting links
+\hypersetup{
+    colorlinks=true,
+    linkcolor=white,
+    filecolor=white,      
+    urlcolor=white,
+    pdftitle={Mohamed Elsantawy - CV},
+}
+
+% Custom Section Header
+\titleformat{\section}
+  {\Large\bfseries\color{darkblue}\MakeUppercase}
+  {}{0em}
+  {}[\vspace{-0.2cm}\rule{\linewidth}{1.5pt}\vspace{0.3cm}] 
+\titlespacing{\section}{0pt}{16pt}{8pt}
+
+% Formatting job headers
+\newcommand{\experience}[4]{
+    \begin{tcolorbox}[colback=teal!10!white, colframe=teal!20!white, boxrule=1pt, arc=4pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+        \begin{minipage}[c]{0.70\textwidth}
+            {\large \textbf{\color{darkblue}#1}} \\
+            {\color{teal}\textbf{\faBuilding \hspace{0.1cm} #2}}
+        \end{minipage}%
+        \begin{minipage}[c]{0.30\textwidth}
+            \raggedleft
+            {\color{textlight}\textbf{\faCalendar \hspace{0.1cm} #3}} \\
+            {\color{textlight}\faMapMarker \hspace{0.1cm} #4}
+        \end{minipage}
+    \end{tcolorbox}
+}
+
+% Tags for Soft Skills
+\newcommand{\cvtag}[1]{
+  \tikz[baseline]\node[anchor=base,draw=gray!30,rounded corners=3pt,inner xsep=1ex,inner ysep=0.75ex,text height=1.5ex,text depth=.25ex,fill=gray!20]{\small\color{textdark} #1};
+  \hspace{0.05cm}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% Header Block
+\begin{minipage}[c]{0.20\textwidth}
+    \begin{tikzpicture}
+        \clip (0,0) circle (1.8cm);
+        \node at (0,0) {\includegraphics[width=3.6cm]{index-removebg-preview.png}};
+    \end{tikzpicture}
+\end{minipage}%
+\hspace{0.05\textwidth}% 
+\begin{minipage}[c]{0.75\textwidth}
+    {\Huge \bfseries \color{textdark} Mohamed Abdelfattah Elsantawy}\\[0.15cm]
+    {\Large \color{teal} \textbf{Production Section Head}}
+\end{minipage}
+
+\vspace{0.4cm}
+
+% Summary Block
+\begin{tcolorbox}[colback=darkblue, colframe=darkblue, boxrule=0pt, arc=0pt, left=15pt, right=15pt, top=12pt, bottom=12pt]
+\color{white}\large
+Results-driven Production Section Head with 14+ years of progressive experience in cement manufacturing, pyro processing, and industrial operations. Proven track record in leading cross-functional teams, optimizing plant performance, and driving operational excellence across multi-site environments. Committed to delivering sustainable production outcomes while upholding the highest standards of quality, safety, and continuous improvement.
+\end{tcolorbox}
+\vspace{-2pt}
+
+% Contact Info Block 
+\begin{tcolorbox}[colback=teal, colframe=teal, boxrule=0pt, arc=0pt, left=15pt, right=15pt, top=6pt, bottom=6pt]
+\small \color{white} \centering
+\faEnvelope \hspace{0.1cm} \href{mailto:mosantawi@gmail.com}{mosantawi@gmail.com} \hspace{0.4cm} 
+\faPhone \hspace{0.1cm} +20 100 919 3767 \hspace{0.4cm}
+\faPhone \hspace{0.1cm} +962 796 028 264 \hspace{0.4cm} 
+\faMapMarker \hspace{0.1cm} Jordan / Egypt \\
+\vspace{0.1cm}
+\faLinkedin \hspace{0.1cm} \href{https://www.linkedin.com/in/mohamed-elsantawi-50929a9a/}{LinkedIn} \hspace{0.4cm}
+\faGithub \hspace{0.1cm} \href{https://github.com/Mohamed-Santawi/}{GitHub} \hspace{0.4cm}
+\faGlobe \hspace{0.1cm} \href{https://mohamed-elsantawy-portfolio.vercel.app/}{Portfolio} \\
+\vspace{0.1cm}
+\faBirthdayCake \hspace{0.1cm} 23rd October 1987 \hspace{0.4cm}
+\faUser \hspace{0.1cm} Married
+\end{tcolorbox}
+
+\cvsection{\faBriefcase \hspace{0.1cm} Work Experience}
+
+\needspace{8\baselineskip}
+\experience{Production Department}{ASEC (Arab Swiss Engineering Company)}{September 2012 – Present}{Egypt / Jordan}
+\vspace{0.1cm}
+\begin{itemize}[leftmargin=*,itemsep=4pt,parsep=0pt,topsep=2pt, label={\color{teal}\textbullet}]
+    \item Operational Experience across Egypt \& Jordan: Sinai Grey Cement | Misr Qena Cement | Alminya ASEC Cement | Assiut BIMIC Cement | Qatrana Cement (Jordan).
+    \item Good knowledge of cement product characteristics and quality control methods and instruments.
+    \item Operated and monitored Cement Tube Mills, Vertical Raw Mills (Atox – Fuller and Gebr. Pfeiffer), Coal Mill, and Rotary Kilns (FLS and KHD) across multiple production lines.
+\end{itemize}
+
+\vspace{0.4cm}
+
+\needspace{8\baselineskip}
+\experience{Production Section Head}{Qatrana Cement Company}{August 2024 – Present}{Jordan}
+\vspace{0.1cm}
+\begin{itemize}[leftmargin=*,itemsep=4pt,parsep=0pt,topsep=2pt, label={\color{teal}\textbullet}]
+    \item Oversee the full production section including all operational shifts, ensuring daily and monthly cement production targets are consistently achieved.
+    \item Lead, develop, and evaluate a team of shift leaders, CCR engineers, field operators, and technicians, fostering a culture of accountability and continuous improvement.
+    \item Set and monitor section-wide KPIs covering clinker output, specific heat consumption, kiln run factor, equipment availability, and quality benchmarks.
+    \item Drive process optimization initiatives across the pyro processing line, raw mill, coal mill, and cement mill to maximize throughput and minimize energy consumption.
+    \item Collaborate with maintenance, quality, and HSE departments to align production goals and ensure seamless cross-functional coordination.
+    \item Review and approve shift reports, root cause analyses (RCAs), and corrective action plans; escalate critical issues to plant management with data-driven recommendations.
+    \item Lead SOP review and development cycles, ensuring operating procedures reflect current best practices and are fully understood by all shift teams.
+    \item Manage raw material and fuel inventory in coordination with procurement, ensuring uninterrupted production supply chain.
+    \item Champion HSE compliance across the section; conduct safety audits, hazard assessments, and enforce strict adherence to safety protocols at all levels.
+    \item Prepare and present monthly production performance reports to senior management, highlighting achievements, deviations, and improvement roadmaps.
+\end{itemize}
+
+\vspace{0.4cm}
+
+\needspace{8\baselineskip}
+\experience{Shift Leader Engineer}{Qatrana Cement Company}{August 2020 – August 2024}{Jordan}
+\vspace{0.1cm}
+\begin{itemize}[leftmargin=*,itemsep=4pt,parsep=0pt,topsep=2pt, label={\color{teal}\textbullet}]
+    \item Oversee all cement production stages across a double-string KHD pyrocyclone system (5-stage preheater, low-NOx calciner, 69m long dry kiln) with a rated capacity of 5,600 tpd, ensuring stable and efficient operation across full shift cycles.
+    \item Lead, direct, and coach a shift team of 20 members (CCR engineers, field operators, and technicians) through daily KPI review sessions, aligning the team on production targets, quality parameters, and energy consumption benchmarks.
+    \item Maintain and optimize specific heat consumption at 740 kcal/kg clinker, monitoring kiln thermal profile, fuel feed rates, and preheater exit gas temperatures to minimize energy waste.
+    \item Develop and enforce adherence to Standard Operating Procedures (SOPs) in collaboration with CCR engineers, reducing process deviations, unplanned stoppages, and quality rejections.
+    \item Monitor and control kiln operational parameters (feed rate, speed, draft, flame shape, burning zone temperature) to ensure consistent clinker quality and coating stability.
+    \item Coordinate with the maintenance team during shift hours to prioritize and execute corrective actions on critical equipment, minimizing downtime and ensuring rapid return to full production.
+    \item Conduct shift handover meetings with full documentation of equipment status, process deviations, pending actions, and safety observations to ensure seamless continuity between shifts.
+    \item Perform root cause analysis (RCA) on process upsets, kiln stoppages, and quality deviations; implement immediate corrective measures and report findings to plant management.
+    \item Ensure full compliance with company HSE requirements, conducting toolbox talks, safety briefings, and hazard assessments at each shift commencement and during critical operational tasks.
+    \item Monitor raw mill, coal mill, and cement mill operations to ensure consistent feed quality and material availability for uninterrupted kiln operation.
+    \item Track and report shift production data including clinker output, specific heat consumption, kiln run factor, and equipment availability to support management decision-making.
+    \item Identify and escalate risks related to process stability, equipment reliability, and personnel safety, ensuring timely intervention before issues escalate to unplanned shutdowns.
+\end{itemize}
+
+\vspace{0.4cm} 
+
+\needspace{8\baselineskip}
+\experience{Senior Kiln Operator (CCR)}{Qatrana Cement Company}{November 2015 – August 2020}{Jordan}
+\vspace{0.1cm}
+\begin{itemize}[leftmargin=*,itemsep=4pt,parsep=0pt,topsep=2pt, label={\color{teal}\textbullet}]
+    \item Operate and control the full pyroprocessing line from the CCR, including double-string 5-stage preheater, low-NOx calciner, 69m long dry kiln, and clinker cooler, maintaining stable and efficient process conditions across the shift.
+    \item Monitor all critical kiln parameters in real time via ABB PLC system — including kiln feed rate, kiln speed, fuel flow, burning zone temperature, preheater exit gas temperature, draft, and oxygen levels — and make prompt corrective adjustments to maintain process stability.
+    \item Control and optimize clinker cooler operation, adjusting airflow distribution and grate speed to achieve target cooler exit temperature and maximize heat recuperation back to the kiln.
+    \item Manage fuel firing systems (primary and secondary fuel — petcoke/HFO/coal) and adjust fuel-to-air ratios to maintain optimal flame shape, burning zone conditions, and NOx emissions within permitted limits.
+    \item Detect early signs of process upsets including snowman formation, ring building, kiln shell hot spots, blockages in preheater cyclones, and false air ingress; take immediate corrective action and notify the shift leader.
+    \item Coordinate with field operators to execute inspections, valve adjustments, and equipment checks as directed from the CCR, ensuring alignment between control room readings and actual field conditions.
+    \item Monitor raw meal chemistry data and clinker quality indicators (LSF, SM, AM, free lime) provided by the laboratory, adjusting kiln parameters as needed to maintain target clinker quality.
+    \item Maintain accurate and detailed shift logs recording all process parameter trends, equipment alarms, process deviations, corrective actions taken, and any abnormal events during the shift.
+    \item Participate in kiln start-up and shutdown procedures, following established SOPs and safety protocols to ensure safe and controlled transitions.
+\end{itemize}
+
+\vspace{0.4cm} 
+
+\cvsection{\faCogs \hspace{0.1cm} Core Expertise \& Skills}
+
+\begin{tcolorbox}[colback=lightgray, colframe=lightgray, boxrule=0pt, arc=4pt, left=10pt, right=10pt, top=10pt, bottom=10pt, breakable]
+\textbf{\large \color{darkblue} \faChartLine \hspace{0.1cm} Technical Skills}
+\vspace{0.2cm}
+\begin{itemize}[leftmargin=*,itemsep=2pt,parsep=0pt,topsep=0pt, label={\color{teal}\textbullet}]
+    \item Pyroprocessing \& Kiln Operation (KHD, FLS)
+    \item Process Control \& Monitoring (ABB PLC)
+    \item Specific Heat \& Energy Optimization
+    \item Raw Mill \& Coal Mill Operation
+    \item Process Engineering \& Flow Analysis
+    \item Quality Control (LSF, SM, AM, Free Lime)
+    \item Thermal Profiling \& Flame Optimization
+    \item Clinker Cooler Optimization
+\end{itemize}
+
+\vspace{0.4cm}
+
+\textbf{\large \color{darkblue} \faLaptopCode \hspace{0.1cm} Web Development} 
+\vspace{0.3cm} \\
+\cvtag{HTML \& CSS}
+\cvtag{JavaScript \& jQuery}
+\cvtag{PHP}
+\cvtag{SQL Database}
+\cvtag{OOP}
+\cvtag{Git \& GitHub}
+\cvtag{C \& C++}
+\cvtag{Data Structures}
+\cvtag{Algorithms}
+
+\vspace{0.5cm}
+
+\textbf{\large \color{darkblue} \faDesktop \hspace{0.1cm} Desktop Applications} 
+\vspace{0.3cm} \\
+\cvtag{MS Word}
+\cvtag{MS Excel}
+\cvtag{MS PowerPoint}
+\cvtag{Photoshop}
+\cvtag{Outlook}
+
+\vspace{0.5cm}
+
+\textbf{\large \color{darkblue} \faUserTie \hspace{0.1cm} Soft Skills} 
+\vspace{0.3cm} \\
+\cvtag{Excellent Communication}
+\cvtag{Working under pressure}
+\cvtag{Decision Making}
+\cvtag{Strategic Planning}
+\cvtag{Negotiation Skills}
+
+\vspace{0.5cm}
+
+\textbf{\large \color{darkblue} \faLanguage \hspace{0.1cm} Languages} 
+\vspace{0.3cm} \\
+\cvtag{Arabic (Native)}
+\cvtag{English (Fluent)}
+\end{tcolorbox}
+
+\cvsection{\faGraduationCap \hspace{0.1cm} Education \& Qualifications}
+
+\begin{tcolorbox}[colback=lightgray, colframe=lightgray, boxrule=0pt, arc=4pt, left=10pt, right=10pt, top=10pt, bottom=10pt, breakable]
+    \textbf{\large \color{darkblue} \faUniversity \hspace{0.1cm} Education}
+    \vspace{0.3cm}
+    
+    \noindent\textbf{\large B.Sc. Chemical Engineering} \hfill {\color{textlight}\textbf{June 2010}} \\
+    \noindent{\color{teal}\textbf{Port Said University}} \hfill {\color{textlight}GPA: 2.56 (Good)}
+    
+    \vspace{0.3cm}
+    
+    \noindent\textbf{\large High School} \hfill {\color{textlight}\textbf{2005}} \\
+    \noindent{\color{teal}\textbf{Experimental Language School}}
+
+    \vspace{0.5cm}
+    \textbf{\large \color{darkblue} \faCertificate \hspace{0.1cm} Certifications}
+    \vspace{0.3cm}
+
+    \noindent\textbf{\large Cement Industry Professional Diploma (CIPD)} \\
+    \noindent{\color{teal}\textbf{American University in Cairo (AUC)}}
+    
+    \vspace{0.3cm}
+    
+    \noindent\textbf{\large ASEC Cement Manufacture Course (ACMC)} \\
+    \noindent{\color{teal}\textbf{Arab Swiss Engineering Company (ASEC)}}
+
+\end{tcolorbox}
+
+\end{document}
