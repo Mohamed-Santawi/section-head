@@ -93,7 +93,7 @@ Results-driven Production Section Head with 14+ years of progressive experience 
 \vspace{0.1cm}
 \faLinkedin \hspace{0.1cm} \href{https://www.linkedin.com/in/mohamed-elsantawi-50929a9a/}{LinkedIn} \hspace{0.4cm}
 \faGithub \hspace{0.1cm} \href{https://github.com/Mohamed-Santawi/}{GitHub} \hspace{0.4cm}
-\faGlobe \hspace{0.1cm} \href{https://mohamed-elsantawy-portfolio.vercel.app/}{Portfolio} \\
+\faGlobe \hspace{0.1cm} \href{https://mohamed-elsantawy.vercel.app/}{Portfolio} \\
 \vspace{0.1cm}
 \faBirthdayCake \hspace{0.1cm} 23rd October 1987 \hspace{0.4cm}
 \faUser \hspace{0.1cm} Married
